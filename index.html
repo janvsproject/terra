@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florania × Katerina Knight — TERRA, a suspended garden</title>
+<meta name="description" content="A suspended textile installation: Florania's illustrated fabrics, hand-embroidered by Katerina Knight with dried flowers, petals and seeds. Compose your own.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__thread"><span></span><i></i></div>
+  <div class="loader__word">Terra</div>
+  <div class="loader__count mono"><span id="loadPct">0</span>%</div>
+</div>
+
+<!-- ============ CURSOR ============ -->
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label mono" id="cursorLabel"></span></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Back to top">
+    <span>Florania</span><em>×</em><span>Katerina Knight</span>
+  </a>
+  <nav class="nav__links mono" aria-label="Sections">
+    <a href="#concept">Concept</a>
+    <a href="#hands">Two hands</a>
+    <a href="#terra">Terra</a>
+    <a href="#atelier" class="nav__cta">The Atelier</a>
+    <a href="#wardrobe">Wardrobe</a>
+  </nav>
+  <button class="nav__sound mono" id="soundBtn" aria-pressed="false">
+    <span class="bars"><i></i><i></i><i></i><i></i></span><span class="lbl">Sound off</span>
+  </button>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__type">
+    <p class="eyebrow mono reveal">Concept proposal · Suspended textile installation</p>
+    <h1 class="hero__title">
+      <span class="line"><span class="w">Florania</span></span>
+      <span class="line x"><span class="w"><em>&times;</em></span></span>
+      <span class="line"><span class="w"><em>Katerina Knight</em></span></span>
+    </h1>
+    <p class="hero__sub reveal">TERRA. A garden that grows <em>beyond</em> the printed cloth.</p>
+  </div>
+  <canvas class="hero__canvas" id="heroCanvas" aria-label="Hanging threads stitched with dried petals. Move your cursor to stir them; drag to pull a thread."></canvas>
+  <div class="hero__hint mono"><span class="dot"></span>Move to stir the threads. Drag one to pull it.<span class="hint-sound">Turn sound on to play them like a harp.</span></div>
+  <a class="hero__scroll mono" href="#concept">Scroll<span></span></a>
+</section>
+
+<!-- ============ CONCEPT ============ -->
+<section class="concept" id="concept">
+  <div class="wrap">
+    <p class="label mono reveal">01 · The concept</p>
+    <h2 class="statement reveal-words">
+      A suspended installation where <em>illustrated fabric</em> meets <em>hand embroidery</em> in dried flowers, petals and seeds. Raised details climb off the print and into the air.
+    </h2>
+    <div class="concept__grid">
+      <div class="concept__col reveal">
+        <p class="mono k">The cloth</p>
+        <p>Florania's original illustrations, printed on fabric and cut in small batches in Italy. Made circular by design.</p>
+      </div>
+      <div class="concept__col reveal">
+        <p class="mono k">The stitch</p>
+        <p>Katerina Knight sews dried botanicals by hand into lace and sheer fabric, one petal, one seed at a time.</p>
+      </div>
+      <div class="concept__col reveal">
+        <p class="mono k">The air</p>
+        <p>Strands hang from a brass rail, tremble when people pass, and can be re-stitched. The work changes every time someone touches it.</p>
+      </div>
+    </div>
+    <blockquote class="quote reveal">
+      <span class="mono">Florania asks</span>
+      “Why should our bodies end at the skin?”
+      <span class="quote__ans">Here the garment doesn't stop at the cloth either.</span>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ TWO HANDS ============ -->
+<section class="hands" id="hands">
+  <div class="wrap">
+    <p class="label mono reveal">02 · Two hands</p>
+    <div class="hands__grid">
+      <article class="hand hand--fl reveal">
+        <div class="hand__media">
+          <figure class="plate plate--big"><img src="assets/ed-door.webp" alt="Florania TERRA editorial: model in layered cream garments opening a freestanding door in a park" loading="lazy"></figure>
+          <figure class="plate plate--small"><img src="assets/fl-illustration.webp" alt="A Florania original illustration in greens and pinks" loading="lazy"><figcaption class="mono">Original illustration</figcaption></figure>
+        </div>
+        <p class="hand__num mono">I.</p>
+        <h3>Florania</h3>
+        <p class="hand__meta mono">Milan · Made in Italy</p>
+        <p>An Italian, genderless label founded and directed by women. Each collection reads like a system of symbols: original illustrations printed onto cloth, then cut and sewn in small runs with a social tailoring cooperative in Mantova. Built to be worn, handed down and lived in.</p>
+        <a class="link mono" href="https://www.florania.org/" target="_blank" rel="noopener">florania.org ↗</a>
+      </article>
+
+      <div class="hands__x" aria-hidden="true">
+        <svg viewBox="0 0 40 600" preserveAspectRatio="none"><path id="xThread" d="M20 0 C 34 120, 6 220, 20 300 S 34 480, 20 600" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+        <span>×</span>
+      </div>
+
+      <article class="hand hand--kk reveal">
+        <div class="hand__media">
+          <figure class="plate plate--big"><img src="assets/kk-portrait.webp" alt="Katerina Knight artwork: a portrait seen through a veil of hand-stitched dried petals" loading="lazy"></figure>
+          <figure class="plate plate--small"><img src="assets/kk-weave.webp" alt="Katerina Knight: sheer fabric stitched with bands of dried petals, held up against a terracotta wall" loading="lazy"><figcaption class="mono">Petal bands on sheer cloth</figcaption></figure>
+        </div>
+        <p class="hand__num mono">II.</p>
+        <h3><em>Katerina Knight</em></h3>
+        <p class="hand__meta mono">Textile artist · United Kingdom</p>
+        <p>A British textile artist who hand-stitches dried flowers, petals and seeds into lace and sheer fabric. Her botanical embroidery fits Florania's illustrations and its commitment to craft. Up close, her pieces read like weather. From a distance, they read like portraits.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TERRA LOOKBOOK ============ -->
+<section class="terra" id="terra">
+  <div class="terra__sticky">
+    <div class="terra__head">
+      <p class="label mono">03 · The collection</p>
+      <h2 class="terra__title">Terra</h2>
+      <p class="terra__intro">Cream silks, laddered knits, indigo dye and copper lace, shot on suspended cars, bare doors and red-lit stairwells. A collection that already looks like it's floating.</p>
+      <div class="terra__progress"><span id="terraBar"></span></div>
+    </div>
+    <div class="terra__track" id="terraTrack">
+      <figure class="look t-tall"><img src="assets/ed-tree.webp" alt="Model seated on a pickup truck lodged in a tree" decoding="async"><figcaption><span class="mono">01</span> Up the tree</figcaption></figure>
+      <figure class="look t-wide"><img src="assets/ed-laundry.webp" alt="Model on a swing among white laundry in a forest" decoding="async"><figcaption><span class="mono">02</span> Washing line</figcaption></figure>
+      <figure class="look t-tall"><img src="assets/ed-car.webp" alt="Model sitting on a levitating green car" decoding="async"><figcaption><span class="mono">03</span> Levitation</figcaption></figure>
+      <figure class="look t-sq"><img src="assets/face-1.webp" alt="Portrait of a model with dark curly hair" decoding="async"><figcaption><span class="mono">04</span> Faces I</figcaption></figure>
+      <figure class="look t-tall"><img src="assets/ed-cube.webp" alt="Model crouched inside a chalk-drawn cube" decoding="async"><figcaption><span class="mono">05</span> Chalk room</figcaption></figure>
+      <figure class="look t-tall"><img src="assets/ed-corridor.webp" alt="Model walking down a red-lit concrete corridor" decoding="async"><figcaption><span class="mono">06</span> Corridor</figcaption></figure>
+      <figure class="look t-wide"><img src="assets/ed-stairs.webp" alt="Model on red-lit geometric stairs" decoding="async"><figcaption><span class="mono">07</span> Stepwell</figcaption></figure>
+      <figure class="look t-sq"><img src="assets/face-2.webp" alt="Portrait of a model with a dark fringe" decoding="async"><figcaption><span class="mono">08</span> Faces II</figcaption></figure>
+      <figure class="look t-wide"><img src="assets/ed-bridge.webp" alt="Model crossing a bridge in red fog" decoding="async"><figcaption><span class="mono">09</span> Red fog</figcaption></figure>
+      <div class="look look--end"><p class="mono">Next</p><a href="#atelier">Hang your own <em>→</em></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ATELIER ============ -->
+<section class="atelier" id="atelier" data-theme="night">
+  <div class="atelier__head wrap">
+    <div>
+      <p class="label mono">04 · The Atelier</p>
+      <h2>Compose the <em>suspension</em></h2>
+    </div>
+    <p class="atelier__lede">This is the installation and you're the embroiderer. Hang threads, stitch petals and seeds and scraps of TERRA fabric onto them, cut the ones you don't want, and let the room's air do the rest.</p>
+  </div>
+
+  <div class="stage" id="stage">
+    <canvas id="atelierCanvas" aria-label="Interactive installation editor"></canvas>
+
+    <!-- tools -->
+    <div class="tools" role="toolbar" aria-label="Tools">
+      <button class="tool is-on" data-tool="hand" title="Pull: drag threads, or pick up a stitch and move it (H)"><svg viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 013 0V11m0-6.5a1.5 1.5 0 013 0V11m0-4.5a1.5 1.5 0 013 0V14a7 7 0 01-7 7h-.5a6 6 0 01-5-2.7L4 16.5a1.6 1.6 0 012.6-1.9L8 16"/></svg><span>Pull</span><kbd>H</kbd></button>
+      <button class="tool" data-tool="stitch" title="Stitch: click or paint along threads to sew the selected botanical (S)"><svg viewBox="0 0 24 24"><path d="M4 20L18 6m0 0l-1.5-3.5L20 4l-1 3.5L18 6zM6 14c3 0 3 4 6 4s3-4 6-4"/></svg><span>Stitch</span><kbd>S</kbd></button>
+      <button class="tool" data-tool="thread" title="Thread: click and drag down from the rail to hang a new strand (T)"><svg viewBox="0 0 24 24"><path d="M3 4h18M12 4v10m0 0c0 3-2 3-2 5s2 2 2 2 2 0 2-2-2-2-2-5z"/></svg><span>Thread</span><kbd>T</kbd></button>
+      <button class="tool" data-tool="dye" title="Dye: brush across threads to recolour them (D)"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></svg><span>Dye</span><kbd>D</kbd></button>
+      <button class="tool" data-tool="cut" title="Scissors: swipe across threads to cut them (X)"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="6" cy="17" r="3"/><path d="M8.5 8.5L20 19M8.5 15.5L20 5"/></svg><span>Cut</span><kbd>X</kbd></button>
+      <button class="tool" data-tool="unpick" title="Unpick: brush over stitches to let them fall (U)"><svg viewBox="0 0 24 24"><path d="M5 19L19 5M14 5h5v5M7 7l3 3M4 12l3 3"/></svg><span>Unpick</span><kbd>U</kbd></button>
+      <div class="tools__sep"></div>
+      <button class="tool tool--mini" id="undoBtn" title="Undo (⌘Z)"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h11a5 5 0 010 10h-3"/></svg><span>Undo</span></button>
+      <button class="tool tool--mini" id="redoBtn" title="Redo (⇧⌘Z)"><svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5M20 9H9a5 5 0 000 10h3"/></svg><span>Redo</span></button>
+    </div>
+
+    <!-- control panel -->
+    <aside class="panel" id="panel">
+      <button class="panel__toggle mono" id="panelToggle" aria-expanded="true">Composition <span>−</span></button>
+      <div class="panel__body">
+        <div class="ctl">
+          <p class="ctl__k mono">Start from</p>
+          <div class="chips" id="presetChips">
+            <button data-preset="meadow" class="is-on">Meadow</button>
+            <button data-preset="terra">Terra scraps</button>
+            <button data-preset="cornflower">Cornflower</button>
+            <button data-preset="banded">Banded</button>
+            <button data-preset="ember">Ember</button>
+            <button data-preset="bare">Bare threads</button>
+          </div>
+        </div>
+        <div class="ctl">
+          <p class="ctl__k mono">Hem line</p>
+          <div class="chips chips--icons" id="hemChips">
+            <button data-hem="straight" title="Straight"><svg viewBox="0 0 40 20"><path d="M2 4h36M6 4v12M14 4v12M22 4v12M30 4v12M36 4v12"/></svg></button>
+            <button data-hem="arc" title="Arc"><svg viewBox="0 0 40 20"><path d="M2 4h36M6 4v6M14 4v11M22 4v12M30 4v10M36 4v5"/></svg></button>
+            <button data-hem="vee" title="Vee"><svg viewBox="0 0 40 20"><path d="M2 4h36M6 4v5M14 4v10M20 4v13M26 4v10M34 4v5"/></svg></button>
+            <button data-hem="cascade" title="Cascade"><svg viewBox="0 0 40 20"><path d="M2 4h36M6 4v3M14 4v6M22 4v9M30 4v12M36 4v14"/></svg></button>
+            <button data-hem="wave" class="is-on" title="Wave"><svg viewBox="0 0 40 20"><path d="M2 4h36M6 4v10M12 4v13M18 4v9M24 4v6M30 4v10M36 4v14"/></svg></button>
+          </div>
+        </div>
+        <div class="ctl">
+          <p class="ctl__k mono">Threads <output id="densOut">—</output></p>
+          <input type="range" id="density" min="10" max="70" value="38" aria-label="Number of threads">
+        </div>
+        <div class="ctl">
+          <p class="ctl__k mono">Printed fabric behind</p>
+          <div class="swatches" id="fabricChips">
+            <button data-fabric="" class="is-on" title="None"><span class="none"></span></button>
+            <button data-fabric="indigo" title="Indigo embroidered print"><img src="assets/fab-indigo.webp" alt=""></button>
+            <button data-fabric="croco" title="Sand croco"><img src="assets/fab-croco.webp" alt=""></button>
+            <button data-fabric="stripe" title="Laddered stripe"><img src="assets/fab-stripe.webp" alt=""></button>
+            <button data-fabric="dye" title="Smoke dye"><img src="assets/fab-dye.webp" alt=""></button>
+            <button data-fabric="illus" title="Florania illustration"><img src="assets/fl-illustration.webp" alt=""></button>
+          </div>
+        </div>
+        <div class="ctl">
+          <p class="ctl__k mono">Thread colour <span class="hint">for new threads &amp; Dye</span></p>
+          <div class="dyes" id="dyeChips"></div>
+        </div>
+        <div class="ctl ctl--row">
+          <div>
+            <p class="ctl__k mono">Air</p>
+            <input type="range" id="wind" min="0" max="100" value="45" aria-label="Wind strength">
+          </div>
+          <div>
+            <p class="ctl__k mono">Room</p>
+            <div class="seg" id="roomSeg"><button data-room="night" class="is-on">Gallery</button><button data-room="day">Daylight</button></div>
+          </div>
+        </div>
+        <div class="ctl ctl--actions">
+          <button class="btn" id="saveBtn">Save</button>
+          <button class="btn" id="loadBtn" disabled>Restore</button>
+          <button class="btn btn--solid" id="exportBtn">Export image ↓</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- botanicals tray -->
+    <div class="tray" id="tray">
+      <div class="tray__label mono"><b>The botanicals</b><span>Pick one to stitch, or drag it straight onto a thread</span></div>
+      <div class="tray__items" id="trayItems"></div>
+    </div>
+
+    <div class="stage__stats mono" id="stats"><span id="statThreads">0</span> threads · <span id="statOrns">0</span> stitches</div>
+    <div class="toast mono" id="toast"></div>
+
+    <div class="coach" id="coach">
+      <div class="coach__card">
+        <p class="mono">How it works</p>
+        <ol>
+          <li><b>Pull</b> a thread and it swings. Grab a petal to move it to another strand.</li>
+          <li><b>Drag</b> any botanical from the tray onto a thread to stitch it.</li>
+          <li><b>Stitch</b> lets you paint petals along the strands. <b>Cut</b> lets you snip them.</li>
+          <li>Pull a <b>knot</b> on the rail to slide its whole strand along.</li>
+        </ol>
+        <button class="btn btn--solid" id="coachGo">Begin</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANATOMY ============ -->
+<section class="anatomy" id="anatomy">
+  <div class="wrap anatomy__grid">
+    <div class="anatomy__text">
+      <p class="label mono reveal">05 · Anatomy of a look</p>
+      <h2 class="reveal">Look <em>No. 23</em></h2>
+      <p class="reveal">A TERRA outfit sheet, annotated with the places where Katerina's dried botanicals could break the surface of the garment. Hover the markers.</p>
+      <ul class="anatomy__list mono" id="anatomyList"></ul>
+    </div>
+    <div class="anatomy__sheet reveal">
+      <img src="assets/sheet-terra23.webp" alt="Florania TERRA outfit sheet, Look No. 23: reversible leather jacket with chain and bead trim over a pleated silk skirt" loading="lazy">
+      <div class="hotspots" id="hotspots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WARDROBE ============ -->
+<section class="wardrobe" id="wardrobe">
+  <div class="wrap wardrobe__head">
+    <p class="label mono reveal">06 · The hanging wardrobe</p>
+    <h2 class="reveal">Seven looks, <em>suspended</em></h2>
+    <p class="reveal">Every garment hangs on its own thread. Pull one and let it swing, or click to look closer.</p>
+  </div>
+  <canvas id="wardrobeCanvas" aria-label="Seven TERRA looks hanging on threads. Drag to swing, click to open."></canvas>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot__big"><span>Nothing ends</span><em>at the surface.</em></div>
+  <div class="foot__grid wrap">
+    <div><p class="mono k">Florania</p><p>Italian circular fashion label, Milan.<br><a href="https://www.florania.org/" target="_blank" rel="noopener">florania.org ↗</a></p></div>
+    <div><p class="mono k">Katerina Knight</p><p>Textile artist, United Kingdom.<br>Dried flowers, petals and seeds, hand-stitched.</p></div>
+    <div><p class="mono k">TERRA</p><p>A suspended textile installation.<br>Concept proposal. Dates and venue to be announced.</p></div>
+    <div><p class="mono k">Your composition</p><p><a href="#atelier">Return to the Atelier →</a></p></div>
+  </div>
+  <p class="foot__fine mono wrap">Concept proposal for a collaboration between Florania and Katerina Knight · Imagery: Florania TERRA and the artists' own work</p>
+</footer>
+</main>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lightbox__inner">
+    <button class="lightbox__close mono" id="lbClose">Close ✕</button>
+    <figure class="lightbox__img"><img id="lbImg" alt=""></figure>
+    <div class="lightbox__text">
+      <p class="mono" id="lbNum"></p>
+      <h3 id="lbTitle"></h3>
+      <p id="lbDesc"></p>
+      <p class="mono lightbox__kk" id="lbKK"></p>
+      <div class="lightbox__nav"><button class="btn" id="lbPrev">← Prev</button><button class="btn" id="lbNext">Next →</button></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/loom.js?v=8"></script>
+<script src="js/main.js?v=8"></script>
+</body>
+</html>
